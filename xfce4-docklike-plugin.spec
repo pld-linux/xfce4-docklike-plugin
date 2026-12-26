@@ -1,12 +1,12 @@
 Summary:	A modern, minimalist taskbar for Xfce
 Summary(pl.UTF-8):	Nowoczesny, minimalistyczny pasek zadań dla Xfce
 Name:		xfce4-docklike-plugin
-Version:	0.5.1
+Version:	0.5.2
 Release:	1
 License:	GPL v3
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-docklike-plugin/0.5/%{name}-%{version}.tar.xz
-# Source0-md5:	bd2ee9482ea6aeb55f8f3a92576f99ff
+# Source0-md5:	a7005d85af36813c86cc20ac15934eb9
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-docklike-plugin
 BuildRequires:	cairo-devel >= 1.16.0
 BuildRequires:	cairo-gobject-devel >= 1.16.0
@@ -62,5 +62,5 @@ rm -rf $RPM_BUILD_ROOT
 %files -f %{name}.lang
 %defattr(644,root,root,755)
 %doc AUTHORS NEWS README.md TODO.md
-%attr(755,root,root) %{_libdir}/xfce4/panel/plugins/libdocklike.so
+%{_libdir}/xfce4/panel/plugins/libdocklike.so
 %{_datadir}/xfce4/panel/plugins/docklike.desktop
